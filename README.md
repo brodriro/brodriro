@@ -33,6 +33,12 @@ Y un par de paquetes de Flutter que publiqué en pub.dev:
 [![HttpMutualAuthentication](https://github-readme-stats.vercel.app/api/pin/?username=brodriro&repo=HttpMutualAuthentication)](https://github.com/brodriro/HttpMutualAuthentication)
 [![SQLHelper](https://github-readme-stats.vercel.app/api/pin/?username=brodriro&repo=FlutterSQLHelper)](https://github.com/brodriro/FlutterSQLHelper)
 
+Otros proyectos en los que ando:
+
+- [Calmrig](https://github.com/brodriro/Calmrig): calma los programas de fondo mientras juegas, en Rust y Tauri.
+- [device-cleanup](https://github.com/brodriro/android-cleanup): audita y limpia dispositivos Android vía ADB, sin root.
+- [Storify](https://github.com/brodriro/storify): un mini NAS web con un agente de IA.
+
 ### Por ahí
 
 <a href="https://linkedin.com/in/brodriro" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="24" width="36" /></a>

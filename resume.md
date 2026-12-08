@@ -1,12 +1,12 @@
 # Brian Rodriguez
-**Desarrollador Android**
+**Desarrollador Android Senior · Kotlin · Open Source**
 
-Trujillo, Perú · brian.rodriro@gmail.com · [LinkedIn](https://linkedin.com/in/brodriro/) · [GitHub](https://github.com/brodriro/)
+Trujillo, Perú · brian.rodriro@gmail.com · [LinkedIn](https://linkedin.com/in/brodriro/) · [GitHub](https://github.com/brodriro/) · [brodriro.github.io](https://brodriro.github.io/)
 
 ---
 
-## Resumen Profesional
-Desarrollador Android con más de 10 años de experiencia en desarrollo de software, especializado en aplicaciones móviles con Java y Kotlin para clientes corporativos. Aplico Clean Architecture, patrones de diseño, pruebas unitarias y prácticas de CI/CD para construir aplicaciones escalables y mantenibles. Tengo experiencia en equipos multidisciplinarios y distribuidos en varios países, y actualmente profundizo en IA generativa y agentes de IA aplicados al desarrollo de software.
+## Perfil
+Desarrollador Android Senior (Kotlin, Java) con más de 10 años de experiencia, hoy en banca digital para BCI en Chile. Mantengo okhttp-json-mock en Maven Central, una librería que retomé tras años sin mantenimiento y migré a Kotlin, y dos paquetes Flutter en pub.dev. Trabajo con Clean Architecture, testing y CI/CD, e incorporo agentes de IA y MCP a mi forma de desarrollar.
 
 ---
 
@@ -14,48 +14,62 @@ Desarrollador Android con más de 10 años de experiencia en desarrollo de softw
 
 | Categoría | Tecnologías |
 |---|---|
-| **Lenguajes** | Kotlin, Java, JavaScript, TypeScript, Dart |
-| **Móvil** | Android SDK, Jetpack Compose, Flutter, React Native |
-| **Arquitectura y calidad** | Clean Architecture, SOLID, Mockito, Unit Testing, SonarQube, Lint |
-| **DevOps y herramientas** | Git, GitHub, Jenkins, CI/CD, Android Studio, Jira, Confluence |
-| **Backend y datos** | Node.js, SQL, MySQL, Firebase |
-| **IA generativa** | Prompt Engineering, LLMs, Claude, agentes de IA |
+| **Lenguajes** | Kotlin, Java, TypeScript, JavaScript, Dart, Rust |
+| **Móvil y escritorio** | Android SDK, Jetpack Compose, Flutter, React Native, Tauri 2 |
+| **Arquitectura y calidad** | Clean Architecture, SOLID, Unit Testing (Mockito), SonarQube, Lint |
+| **DevOps y herramientas** | Git, GitHub Actions, Jenkins, CI/CD, Maven Central, ADB, Jira, Confluence |
+| **Backend y datos** | Node.js, NestJS, FastAPI, React + Vite, SQL / MySQL, Firebase |
+| **IA aplicada** | LLMs, agentes (ReAct, tool-calling), MCP, Prompt Engineering, Claude Code |
 
 ---
 
 ## Experiencia Profesional
 
-### Android Developer — BCI (cliente) · Nisum
-*2020 – Presente*
+### Android Developer — Nisum
+*2020 – Presente · Cliente: BCI (banca, Chile)*
 
-- Desarrollo de nuevas funcionalidades y soporte de soluciones existentes en aplicaciones Android, con foco en escalabilidad y rendimiento.
-- Colaboración con equipos multidisciplinarios para implementar soluciones móviles alineadas con los objetivos del cliente.
-- Aplicación de Clean Architecture, pruebas unitarias con Mockito, análisis de calidad con SonarQube y entrega continua con Jenkins.
+- Desarrollo de nuevas funcionalidades y evolución de la app Android de BCI en Java y Kotlin, con foco en escalabilidad, seguridad y rendimiento.
+- Aplicación de Clean Architecture y SOLID, pruebas unitarias con Mockito y control de calidad continuo con SonarQube.
+- Integración y entrega continua con Jenkins; trabajo ágil con equipos multidisciplinarios del cliente.
 
-**Tecnologías:** Java, Kotlin, Security, Mockito, Unit Test, Jenkins, Git, Clean Architecture, CI/CD, Android Studio, Jira, Confluence, Salesforce, SonarQube.
+**Tecnologías:** Kotlin, Java, Mockito, Jenkins, SonarQube, Salesforce, Jira, Confluence.
 
-### Center Developer — EverisYou · NTTDATA
+### Center Developer — EverisYou (NTT DATA)
 *2018 – 2020*
 
-- Contribución al desarrollo de una red social interna corporativa, en conjunto con equipos distribuidos en España, Chile, Brasil y México.
-- Implementación de mejoras basadas en buenas prácticas de arquitectura y cumplimiento de los estándares de calidad definidos.
+- Desarrollo Android de una red social corporativa interna junto a equipos distribuidos en España, Chile, Brasil y México.
+- Mejoras de arquitectura (Clean Architecture) y cumplimiento de estándares de calidad con SonarQube y Lint.
 
-**Tecnologías:** Android, Java, Git, Clean Architecture, SonarQube, Lint, Jira, Node.js.
+**Tecnologías:** Android, Java, Node.js, Git, Jira.
 
 ### Fullstack Developer — CleverClouds
 *2014 – 2018*
 
-- Liderazgo del desarrollo de soluciones para clientes de los sectores de restauración, logística y aplicaciones para mascotas, cubriendo backend y frontend.
-- Implementación de funcionalidades clave en aplicaciones web y móviles, cuidando su correcto funcionamiento y escalabilidad.
+- Lideré el desarrollo de soluciones web y móviles, backend y frontend, para clientes de restauración, logística y mascotas.
+- Backends en Node.js y MySQL; apps en Android nativo y React Native con Firebase y analítica.
+- Soporte técnico a estrategias de marketing digital: SEO, SEM y Facebook for Business.
 
-**Tecnologías:** Node.js, Android, Java, JavaScript, MySQL, React Native, Ubuntu, Bash, Git, npm, Firebase, Google Analytics, Facebook for Business, SEO, SEM.
+**Tecnologías:** Node.js, Java, JavaScript, React Native, MySQL, Firebase, Bash.
 
 ---
 
 ## Proyectos Open Source
-- **[okhttp-json-mock](https://central.sonatype.com/artifact/io.github.brodriro/okhttp-json-mock)** (`io.github.brodriro:okhttp-json-mock`) — Librería Kotlin para simular respuestas de OkHttp y Retrofit con archivos JSON locales. Publicada en Maven Central. [Código](https://github.com/brodriro/okhttp-json-mock)
-- **[Autenticación Mutua - Flutter](https://pub.dev/packages/http_mutual_authentication)** (`http_mutual_authentication`) — Paquete publicado en pub.dev. [Código](https://github.com/brodriro/HttpMutualAuthentication)
-- **[SQL Helper - Flutter](https://pub.dev/packages/sql_helper)** (`sql_helper`) — Paquete publicado en pub.dev. [Código](https://github.com/brodriro/FlutterSQLHelper)
+
+- **[okhttp-json-mock](https://github.com/brodriro/okhttp-json-mock)** — Librería Kotlin en [Maven Central](https://central.sonatype.com/artifact/io.github.brodriro/okhttp-json-mock) (`io.github.brodriro:okhttp-json-mock`).
+  - Mantengo el fork de una librería abandonada desde 2018: la migré a Kotlin y publiqué la 4.0 y la 4.1.
+  - Interceptor que responde las llamadas de OkHttp y Retrofit con archivos locales: mocks por método HTTP y por código de estado, latencia y fallos simulados, y helpers para tests.
+  - *Kotlin · OkHttp · Retrofit · Gradle · CI/CD y docs con GitHub Actions*
+- **[Calmrig](https://github.com/brodriro/Calmrig)** — Optimizador de sistema para juegos.
+  - App de escritorio (pre-release 0.2.0, Windows) que limita procesos de fondo por niveles, gestiona energía y pantalla, lee sensores y mide FPS con pruebas A/B.
+  - Todo cambio es reversible mediante un journal; la interfaz corre sin privilegios y un helper elevado acepta solo una lista cerrada de órdenes. Incluye CLI.
+  - *Rust · Tauri 2 · PresentMon*
+- **[device-cleanup](https://github.com/brodriro/android-cleanup)** — Auditoría y limpieza de Android vía ADB.
+  - CLI y panel web que inventarían apps, procesos y servicios de un dispositivo sin root, los clasifican por riesgo y estiman la RAM y el almacenamiento recuperables.
+  - Limpieza reversible con dry-run por defecto, backups y restauración.
+  - *Python · FastAPI · Typer · React · Vite · ADB*
+- **[Storify](https://github.com/brodriro/storify)** — NAS web multiusuario en NestJS con un agente conversacional (ReAct y tool-calling) que consulta disco, busca y resume documentos y lanza backups.
+- **[MCP Server en Kotlin](https://github.com/brodriro/mcp-server-public)** — Servidor MCP con el SDK de Kotlin que expone a LLMs herramientas de clima y envío de correo.
+- **Paquetes Flutter en pub.dev** — [`http_mutual_authentication`](https://pub.dev/packages/http_mutual_authentication) ([código](https://github.com/brodriro/HttpMutualAuthentication)), peticiones HTTP con cifrado por clave pública, y [`sql_helper`](https://pub.dev/packages/sql_helper) ([código](https://github.com/brodriro/FlutterSQLHelper)), un helper sobre sqflite para tablas y consultas.
 
 ---
 
@@ -69,7 +83,7 @@ Certificados disponibles en [CERTIFICADOS.md](CERTIFICADOS.md).
 
 | Año | Curso | Plataforma |
 |---|---|---|
-| 2026 | AI Engineer Core Track: LLM Engineering, RAG, QLoRA,Agents (33.5) | Udemy |
+| 2026 | AI Engineer Core Track: LLM Engineering, RAG, QLoRA y Agents (33.5 h) | Udemy |
 | 2026 | Curso Completo de Ingeniería de Agentes de IA (25.5 h) | Udemy |
 | 2026 | AI Coder: Complete Claude Code & Coding Agents (16.5 h) | Udemy |
 | 2025 | Product Management para Mobile (15 h) | Platzi |
